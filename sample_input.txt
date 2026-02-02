@@ -1,0 +1,20 @@
+Hello Sensei,
+
+Please contact bruce.wayne@example.com or c.menankiti@alustudent.com.
+For emergencies, call +(250)79-622-0449 or 078-456-7890. You could also visit my sites below:
+
+https://www.youtube.com
+https://admin.example.org/login
+
+Our office hours are from Monday - Thursday:
+8:30 AM - 4:30 PM
+08:30 - 16:30
+
+The below are invalid contents that aren't meant to be matched and will not be:
+ginger@@example..com
+Peterparker@yahoo.com
+http://www.youtube.com/
+25:99 
+
+
+Thank you for your time and hopefully, I get my full mark. :)

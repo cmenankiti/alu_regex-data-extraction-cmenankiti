@@ -1,0 +1,20 @@
+{
+    "emails": [
+        "c.menankiti@alustudent.com",
+        "bruce.wayne@example.com"
+    ],
+    "phone_numbers": [
+        "+(250)79-622-0449 ",
+        "078-456-7890"
+    ],
+    "urls": [
+        "https://www.youtube.com",
+        "https://admin.example.org/login"
+    ],
+    "times": [
+        "16:30",
+        "08:30",
+        "4:30 PM",
+        "8:30 AM"
+    ]
+}
